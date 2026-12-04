@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Home | Kenny's Portfolio</title>
+        <link rel="stylesheet" href="css/style.css">
+        <link rel="stylesheet" href="css/bootstrap.min.css">
+        <script type="module" src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/main.js" defer></script>
+    </head>
+    <body>
+        <header class="site-header">
+            <nav class="navbar md:navbar-expand bg-1 fg-2">
+                <div class="container-fluid">
+                    <a class="navbar-brand" href="#">KENNY'S PORTFOLIO</a>
+                    <button class="btn-icon navbar-toggler" type="button" data-bs-toggle="drawer" data-bs-target="#navbarNavMenu" aria-controls="navbarNavMenu" aria-expanded="false" aria-label="Toggle navigation">
+                        <span class="navbar-toggler-icon" aria-hidden="true"></span>
+                    </button>
+                    <dialog class="drawer drawer-end" tabindex="-1" id="navbarNavMenu" aria-labelledby="navbarNavMenuLabel">
+                        <div class="drawer-header">
+                            <h5 class="drawer-title" id="navbarNavMenuLabel">Menu</h5>
+                            <button type="button" class="btn-close" data-bs-dismiss="drawer" aria-label="Close"></button>
+                        </div>
+                        <div class="drawer-body">
+                            <ul class="navbar-nav me-auto mb-2">
+                                <li class="nav-item">
+                                    <a class="nav-link active" aria-current="page" href="index.html">Home</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="detail.html">Latest Project</a>
+                                </li>
+                                <li class="nav-item">
+                                    <a class="nav-link" href="contact.html">Contact Us</a>
+                                </li>
+                            </ul>
+                        </div>
+                    </dialog>
+                </div>
+            </nav>
+        </header>
+        <main>
+            <h1>Welcome to my portfolio!</h1>
+            <div class="container mt-5">
+                <div id="carouselExample" class="carousel carousel-overlay slide" data-bs-autoplay="true">
+                    <div class="carousel-inner rounded-5">
+                        <div class="carousel-item active" data-bs-interval="4000">
+                            <img src="images/banner1.jpg" class="d-block w-100" alt="PLACEHOLDER">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="4000">
+                            <img src="images/banner2.jpg" class="d-block w-100" alt="PLACEHOLDER">
+                        </div>
+                        <div class="carousel-item" data-bs-interval="4000">
+                            <img src="images/banner3.jpg" class="d-block w-100" alt="PLACEHOLDER">
+                        </div>
+                    </div>
+                    <div class="carousel-overlay-controls">
+                        <div>
+                            <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                                <span class="carousel-icon-prev" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+                            <button class="btn-icon btn-sm btn-subtle theme-secondary" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                                <span class="carousel-icon-next" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                        <div class="carousel-indicators">
+                            <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                            <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="1" aria-label="Slide 2"></button>
+                            <button type="button" data-bs-target="#carouselExample" data-bs-slide-to="2" aria-label="Slide 3"></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="my-4">
+                <label for="searchBox" class="form-label">Search</label>
+                <input type="search" id="searchBox" class="form-control" placeholder="Type to search">
+            </div>
+          
+            <div class="d-flex gap-2 mb-3" id="filters">
+                <button type="button" class="btn-solid theme-primary filter-btn is-active" data-category="All" aria-pressed="true">All</button>
+                <button type="button" class="btn-solid theme-primary filter-btn" data-category="Drinks" aria-pressed="false">Drinks</button>
+                <button type="button" class="btn-solid theme-primary filter-btn" data-category="Snacks" aria-pressed="false">Snacks</button>
+                <button type="button" class="btn-solid theme-primary filter-btn" data-category="Meals" aria-pressed="false">Meals</button>
+            </div>
+          
+            <p id="count" role="status" aria-live="polite"></p>
+            <p>Saved: <span id="savedCount">0</span></p>
+
+            <!-- JavaScript draws the cards here. Leave this container empty. -->
+            <div class="row g-4" id="tourList"></div>
+
+        </main>
+        <footer class="site-footer">
+            <p class="bg-secondary text-center mt-1 mx-4 p-3">&copy; 2026 Kenny Chau - CCT360</p>
+        </footer>
+    </body>
+</html>
