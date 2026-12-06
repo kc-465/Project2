@@ -21,12 +21,8 @@ if (window.location.pathname == '/index.html') {
                     <p>${item.category} - ${item.dates}</p>
                     <p>${item.description}</p>
                     <div class="row">
-                        <button type="button" class="col-6 btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="${item.tag}" disabled>
-                            Read More
-                        </button>
-                        <button type="button" class="col-6 btn-solid theme-primary save-btn" data-id="${item.id}" aria-pressed="false">
-                            Save
-                        </button>
+                        <button type="button" class="col-6 btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="${item.tag}" disabled>Read Morebutton>
+                        <button type="button" class="col-6 btn-solid theme-primary save-btn" data-id="${item.id}" aria-pressed="false">Save</button>
                     </div>
                 </div>
             </div>
