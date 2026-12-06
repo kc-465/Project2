@@ -11,6 +11,7 @@ themeBtn.addEventListener("click", ()=> {
 
 const hostDebug = "http://127.0.0.1:5500/";
 const hostLive = "https://kc-465.github.io/Project2/";
+console.log(window.location.href);
 
 // JS function that checks for the main page. I've obtained this code from a forum post written in 2012 ("https://stackoverflow.com/questions/9578348/best-way-to-execute-js-only-on-specific-page").
 if (window.location.href == hostDebug + 'index.html') {
