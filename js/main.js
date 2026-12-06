@@ -9,8 +9,6 @@ themeBtn.addEventListener("click", ()=> {
     themeBtn.setAttribute("aria-pressed", goDark);
 })
 
-// JS function that checks for the main page. I've obtained this code from a forum post written in 2012 ("https://stackoverflow.com/questions/9578348/best-way-to-execute-js-only-on-specific-page").
-if (window.location.pathname == '/index.html') {
     // Card template, has HTML data written out with Bootstrap 6 detailing where necessary; code recycled from week 11 walkthrough.
     function cardHTML(item) {
         return `
@@ -53,17 +51,3 @@ if (!btn) return;
     }
     savedCount.textContent = savedIds.length;
 });
-}else if (window.location.pathname == '/detail.html'){
-    // Provides functionality to a detail hiding button, hiding the hardware/software used; code recycled from week 11 walkthrough.
-    const noteA = document.querySelector("#noteA");
-    const noteB = document.querySelector("#noteB");
-    const noteBtn = document.querySelector("#noteBtn");
-
-    noteBtn.addEventListener("click", () => {
-        const isHiddenA = noteA.classList.toggle("d-none");
-        const isHiddenB = noteB.classList.toggle("d-none");
-        noteBtn.textContent = isHiddenA ? "Show Tools Used" : "Hide Tools Used";
-        noteBtn.setAttribute("aria-expanded", !isHiddenA);
-        noteBtn.setAttribute("aria-expanded", !isHiddenB);
-    });
-}
