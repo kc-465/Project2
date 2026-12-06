@@ -13,7 +13,7 @@ themeBtn.addEventListener("click", ()=> {
 function cardHTML(item) {
     return `
     <div class="col-12 md:col-6 lg:col-4 p-5">
-    <div class="card h-100">
+        <div class="card h-100">
             <div class="card-body d-flex flex-column">
                 <h3 class="card-title">${item.title}</h3>
                 <p>${item.category} - ${item.dates}</p>
@@ -40,18 +40,18 @@ const savedIds = [];
 const savedCount = document.querySelector("#savedCount");
 
 tourList.addEventListener("click", event => {
-const btn = event.target.closest(".save-btn");
+    const btn = event.target.closest(".save-btn");
     
-if (!btn) return;
-    const id = Number(btn.dataset.id);
-    const isSaved = btn.classList.toggle("is-saved");
-    btn.textContent = isSaved ? "Saved" : "Save";
-    btn.setAttribute("aria-pressed", isSaved);
+    if (!btn) return;
+        const id = Number(btn.dataset.id);
+        const isSaved = btn.classList.toggle("is-saved");
+        btn.textContent = isSaved ? "Saved" : "Save";
+        btn.setAttribute("aria-pressed", isSaved);
     
-    if (isSaved) {
-        savedIds.push(id);
-    } else {
+        if (isSaved) {
+            savedIds.push(id);
+        } else {
         savedIds.splice(savedIds.indexOf(id), 1);
-    }
+        }
     savedCount.textContent = savedIds.length;
 });
