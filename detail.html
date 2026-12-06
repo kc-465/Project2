@@ -1,12 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="dark">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Home | Kenny's Portfolio</title>
+        <title>Latest Project | Kenny's Portfolio</title>
         <link rel="stylesheet" href="css/style.css">
         <link rel="stylesheet" href="css/bootstrap.min.css">
         <script type="module" src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/data.js" defer></script>
         <script src="js/main.js" defer></script>
     </head>
     <body>
@@ -32,6 +33,13 @@
                                 </li>
                                 <li class="nav-item">
                                     <a class="nav-link" href="contact.html">Contact Us</a>
+                                </li>
+                                <li>
+                                    <button type="button" id="themeBtn" class="nav-link" aria-pressed="false">Light Mode</button>
+                                </li>
+                                <li>
+                                    <!--<p id="count" role="status" aria-live="polite"></p>-->
+                                    <button class="nav-link" disabled>Saved: <span id="savedCount">0</span></button>
                                 </li>
                             </ul>
                         </div>
@@ -60,11 +68,11 @@
                     <p>
                         <b>Date Completed:</b> Nov. 2nd, 2025<br>
                         <b>Production Time:</b> 5 days<br>
-                        <b>Resolution:</b><br>
-                        2160p60 <small>(raw)</small>, 1080p30 <small>(as rendered)</small><br>
+                        <b>Resolution:</b> 2160p60 <small>(raw)</small>, 1080p30 <small>(as rendered)</small><br>
                     </p>
+                    <button type="button" id="noteBtn" class="btn-subtle theme-secondary m-5" aria-controls="note" aria-expanded="true">Hide Tools Used</button>
                     <div class="col-6">
-                        <p>
+                        <p id="noteA">
                             <b>Equipment Used:</b><br>
                             - iPhone X<br>
                             - iPhone 15 Pro<br>
@@ -72,7 +80,7 @@
                         </p>
                     </div>
                     <div class="col-6">
-                        <p>
+                        <p id="noteB">
                             <b>Software Used:</b><br>
                             - OBS Studio<br>
                             - Paint.NET<br>
@@ -81,6 +89,9 @@
                     </div>
                 </div>
             </section>
+            <div class="text-center">
+                <img class="w-75" src="images/EglintonWestLineFakeMap.png" alt="Subway System Map"/>
+            </div>
         </main>
         <footer class="site-footer">
             <p class="bg-secondary text-center mt-1 mx-4 p-3">&copy; 2026 Kenny Chau - CCT360</p>

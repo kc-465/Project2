@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="dark">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -7,6 +7,7 @@
         <link rel="stylesheet" href="css/style.css">
         <link rel="stylesheet" href="css/bootstrap.min.css">
         <script type="module" src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/data.js" defer></script>
         <script src="js/main.js" defer></script>
     </head>
     <body>
@@ -33,6 +34,13 @@
                                 <li class="nav-item">
                                     <a class="nav-link" href="contact.html">Contact Us</a>
                                 </li>
+                                <li>
+                                    <button type="button" id="themeBtn" class="nav-link" aria-pressed="false">Light Mode</button>
+                                </li>
+                                <li>
+                                    <!--<p id="count" role="status" aria-live="polite"></p>-->
+                                    <button class="nav-link" disabled>Saved: <span id="savedCount">0</span></button>
+                                </li>
                             </ul>
                         </div>
                     </dialog>
@@ -45,13 +53,13 @@
                 <div id="carouselExample" class="carousel carousel-overlay slide" data-bs-autoplay="true">
                     <div class="carousel-inner rounded-5">
                         <div class="carousel-item active" data-bs-interval="4000">
-                            <img src="images/banner1.jpg" class="d-block w-100" alt="PLACEHOLDER">
+                            <img src="images/banner1.png" class="d-block w-100" alt="Subway System Map with Giant Text reading 'BEFORE THE CROSSTOWN'">
                         </div>
                         <div class="carousel-item" data-bs-interval="4000">
-                            <img src="images/banner2.jpg" class="d-block w-100" alt="PLACEHOLDER">
+                            <img src="images/banner2.jpg" class="d-block w-100" alt="Train passing through valley">
                         </div>
                         <div class="carousel-item" data-bs-interval="4000">
-                            <img src="images/banner3.jpg" class="d-block w-100" alt="PLACEHOLDER">
+                            <img src="images/banner3.png" class="d-block w-100" alt="Video game train station fare gates with train in background">
                         </div>
                     </div>
                     <div class="carousel-overlay-controls">
@@ -75,8 +83,6 @@
             </div>
             
             <h2 class="text-center p-5">My Hobbies & Projects</h2>
-            <p id="count" role="status" aria-live="polite"></p>
-            <p class="text-center p-3">Saved: <span id="savedCount">0</span></p>
 
             <!-- JavaScript draws the cards here. Leave this container empty. -->
             <div class="row g-4" id="tourList"></div>

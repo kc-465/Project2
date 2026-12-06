@@ -1,12 +1,13 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-bs-theme="dark">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Home | Kenny's Portfolio</title>
+        <title>Contact Us | Kenny's Portfolio</title>
         <link rel="stylesheet" href="css/style.css">
         <link rel="stylesheet" href="css/bootstrap.min.css">
         <script type="module" src="js/bootstrap.bundle.min.js"></script>
+        <script src="js/data.js" defer></script>
         <script src="js/main.js" defer></script>
     </head>
     <body>
@@ -32,6 +33,13 @@
                                 </li>
                                 <li class="nav-item">
                                     <a class="nav-link active" aria-current="page" href="contact.html">Contact Us</a>
+                                </li>
+                                <li>
+                                    <button type="button" id="themeBtn" class="nav-link" aria-pressed="false">Light Mode</button>
+                                </li>
+                                <li>
+                                    <!--<p id="count" role="status" aria-live="polite"></p>-->
+                                    <button class="nav-link" disabled>Saved: <span id="savedCount">0</span></button>
                                 </li>
                             </ul>
                         </div>
