@@ -9,23 +9,27 @@ themeBtn.addEventListener("click", ()=> {
     themeBtn.setAttribute("aria-pressed", goDark);
 })
 
-    // Card template, has HTML data written out with Bootstrap 6 detailing where necessary; code recycled from week 11 walkthrough.
-    function cardHTML(item) {
-        return `
-        <div class="col-12 md:col-6 lg:col-4 p-5">
-            <div class="card h-100">
-                <div class="card-body d-flex flex-column">
-                    <h3 class="card-title">${item.title}</h3>
-                    <p>${item.category} - ${item.dates}</p>
-                    <p>${item.description}</p>
-                    <div class="row">
-                        <button type="button" class="col-6 btn-solid theme-primary" data-bs-toggle="dialog" data-bs-target="${item.tag}" disabled>Read More</button>
-                        <button type="button" class="col-6 btn-solid theme-primary save-btn" data-id="${item.id}" aria-pressed="false">Save</button>
-                    </div>
+// Card template, has HTML data written out with Bootstrap 6 detailing where necessary; code recycled from week 11 walkthrough.
+function cardHTML(item) {
+    return `
+    <div class="col-12 md:col-6 lg:col-4 p-5">
+    <div class="card h-100">
+            <div class="card-body d-flex flex-column">
+                <h3 class="card-title">${item.title}</h3>
+                <p>${item.category} - ${item.dates}</p>
+                <p>${item.description}</p>
+                <div class="row">
+                    <button type="button" class="col-6 btn-solid theme-primary" data-id="${item.id}" aria-pressed="false" disabled>
+                        Read More
+                    </button>
+                    <button type="button" class="col-6 btn-solid theme-primary save-btn" data-id="${item.id}" aria-pressed="false">
+                        Save
+                    </button>
                 </div>
             </div>
-        </div>`;
-    } 
+        </div>
+    </div>`;
+}
 
 // Draws data from data.js and displays them in a predefined section; code recycled from week 11 walkthrough.
 const tourList = document.querySelector("#tourList");
